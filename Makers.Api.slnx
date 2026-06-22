@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/.template.config/">
+    <File Path="template.json" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Makers.Api.Authentication.Application/Makers.Api.Authentication.Application.csproj" />
+    <Project Path="src/Makers.Api.Authentication/Makers.Api.Authentication.csproj" />
+    <Project Path="src/Makers.Api.Common/Makers.Api.Common.csproj" />
+    <Project Path="src/Makers.Api.Domain/Makers.Api.Domain.csproj" />
+    <Project Path="src/Makers.Api.Infrastructure/Makers.Api.Infrastructure.csproj" />
+    <Project Path="src/Makers.Api.Loans.Application/Makers.Api.Loans.Application.csproj" Id="9717059d-8cdf-45ea-9750-62f4ff9339c7" />
+    <Project Path="src/Makers.Api.Loans/Makers.Api.Loans.csproj" Id="2f2c98cf-3f1b-4612-bdf5-1da0568094b1" />
+    <Project Path="src/Makers.Api.Notification.Application/Makers.Api.Notification.Application.csproj" />
+    <Project Path="src/Makers.Api.Notification/Makers.Api.Notification.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Makers.Api.Loans.Tests/Makers.Api.Loans.Tests.csproj" />
+  </Folder>
+</Solution>

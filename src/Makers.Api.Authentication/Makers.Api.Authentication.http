@@ -1,0 +1,6 @@
+@Makers.Api.Authentication_HostAddress = http://localhost:5017
+
+GET {{Makers.Api.Authentication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
